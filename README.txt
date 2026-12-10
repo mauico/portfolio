@@ -1,5 +1,7 @@
 Maurice Cordero Portfolio
 
-Open index.html locally to preview. Keep the folder structure intact. Upload the contents of this folder to a GitHub Pages repository to publish.
+This source update adds the Academic Work case study page and includes the current HTML, CSS, and JavaScript files for the portfolio.
 
-Project galleries include click-to-view full-size images. The About and other portfolio category pages currently display Under Construction placeholders.
+The assets folder is intentionally excluded from this ZIP. Keep the existing assets folder in your GitHub repository when uploading these files; the pages continue to reference the existing assets paths.
+
+Upload the contents of this folder to the same location in your GitHub Pages repository, preserving the projects/ folder structure. Open index.html locally to preview the site.
