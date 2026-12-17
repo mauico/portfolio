@@ -3,7 +3,7 @@
 .digital-page{overflow:hidden}
 .digital-hero{max-width:var(--content);margin:auto;padding:clamp(42px,5vw,76px) var(--gutter) clamp(58px,7vw,92px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(34px,5vw,76px);align-items:center}
 .digital-hero-media{margin:0;position:relative;min-width:0}
-.digital-hero-media>a{display:block;overflow:hidden;background:#e5dfd5;aspect-ratio:1.12/1}
+.digital-hero-media>a{display:block;overflow:hiddenaspect-ratio:1.12/1}
 .digital-hero-media img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s}
 .digital-hero-media>a:hover img{transform:scale(1.025)}
 .media-caption,.visual-caption{display:block;margin-top:10px;color:var(--muted);font-size:8px;letter-spacing:.12em;font-weight:500}
@@ -47,10 +47,10 @@
 .experience-links a:hover{color:var(--accent)}
 .benilde-visuals,.baseup-visuals{min-width:0}
 .benilde-visuals,.baseup-visuals{min-width:0}
-.evidence-carousel{position:relative;overflow:hidden;background:#e5dfd5}
+.evidence-carousel{position:relative;overflow:hidden}
 .carousel-track{display:flex;width:100%;transform:translateX(0);transition:transform .65s cubic-bezier(.22,.61,.36,1);will-change:transform}
-.carousel-slide{display:block;flex:0 0 100%;width:100%;aspect-ratio:16/10;overflow:hidden;background:#e5dfd5}
-.carousel-slide img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#e5dfd5;transition:transform .45s}
+.carousel-slide{display:block;flex:0 0 100%;width:100%;aspect-ratio:16/10;overflow:hidden}
+.carousel-slide img{display:block;width:100%;height:100%;object-fit:contain;object-position:centertransition:transform .45s}
 .carousel-slide:hover img{transform:scale(1.015)}
 .carousel-controls{position:absolute;right:14px;bottom:14px;display:flex;gap:7px}
 .carousel-arrow{width:39px;height:39px;border:1px solid rgba(23,23,21,.55);border-radius:50%;background:rgba(245,242,235,.94);color:var(--ink);font:inherit;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s,border-color .2s}
@@ -84,3 +84,7 @@
 @media(max-width:900px){.digital-hero{grid-template-columns:1fr 1fr;gap:30px}.digital-hero h1{font-size:clamp(37px,5vw,53px)}.digital-overview,.workflow-section{gap:35px}.experience-feature{grid-template-columns:minmax(240px,.8fr) minmax(0,1.2fr);gap:28px}.toolkit-groups{gap:24px}}
 @media(max-width:640px){.digital-hero{grid-template-columns:1fr;gap:25px;padding-top:28px;padding-bottom:44px}.digital-hero-media>a{aspect-ratio:1.2/1}.digital-hero h1{font-size:clamp(39px,10.5vw,55px)}.digital-hero-description{font-size:14px;margin-top:17px}.digital-overview,.workflow-section{grid-template-columns:1fr;gap:17px;padding-top:36px;padding-bottom:48px}.digital-overview-copy{padding-top:0}.digital-overview-copy p,.workflow-intro>p:last-child{font-size:13px}.digital-section-heading h2,.section-heading h2,.workflow-intro h2{font-size:33px}.expertise-section,.experience-section,.toolkit-section{padding-top:38px;padding-bottom:50px}.expertise-grid{grid-template-columns:1fr;gap:9px}.expertise-card{min-height:150px;padding:19px 17px;grid-template-columns:32px 1fr 18px;gap:10px}.expertise-card h3{font-size:17px}.experience-section>.section-heading{margin-bottom:28px}.experience-feature{grid-template-columns:1fr;gap:25px;padding-bottom:45px}.experience-feature+.experience-feature{padding-top:42px}.experience-copy h3{font-size:38px}.experience-summary{font-size:13px}.experience-metrics{margin-top:22px}.metric{min-height:95px;padding:14px 12px}.metric strong{font-size:31px}.metric span{font-size:9px}.carousel-slide{aspect-ratio:4/3}.carousel-controls{right:9px;bottom:9px}.carousel-arrow{width:35px;height:35px}.workflow-steps{gap:0 15px}.workflow-steps h3{font-size:15px}.workflow-steps p{font-size:10px}.toolkit-groups{grid-template-columns:1fr;gap:22px}.tool-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tool-logo,.tool-text-mark{min-height:94px;padding:10px 5px}.tool-logo img{width:37px;height:34px}.tool-logo span,.tool-text-mark span{font-size:8px}.digital-next{margin-left:var(--gutter);margin-right:var(--gutter);padding-bottom:42px}.digital-next h2{font-size:27px}.digital-next>a{width:42px;height:42px}}
 @media(prefers-reduced-motion:reduce){.digital-hero-media img,.carousel-track,.carousel-slide img,.expertise-card,.digital-next>a{transition:none}}
+
+
+/* Images sit directly on the page background, without colored container fills. */
+.digital-hero-media>a,.evidence-carousel,.carousel-slide,.carousel-slide img{background:transparent}
