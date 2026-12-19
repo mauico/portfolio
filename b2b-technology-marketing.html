@@ -78,6 +78,20 @@
     @media(max-width:850px){.b2b-hero{grid-template-columns:1fr}.b2b-hero-aside{max-width:520px}.b2b-section-heading{grid-template-columns:1fr;gap:12px}.case-study-top,.product-feature,.ovu-case{grid-template-columns:1fr}.content-flow{grid-template-columns:1fr;gap:8px}.flow-arrow{transform:rotate(90deg)}.flow-source,.flow-output,.flow-destination{min-height:0}.flow-branch{margin-top:12px}.marketing-collab{grid-template-columns:1fr 1fr}.client-context{grid-template-columns:1fr}.how-steps{grid-template-columns:1fr 1fr}}
     @media(max-width:600px){.b2b-hero h1{font-size:clamp(3.2rem,15vw,5rem)}.b2b-expertise-grid,.product-grid{grid-template-columns:1fr}.b2b-expertise-grid article{min-height:0;padding:21px 18px}.positioning-evolution{grid-template-columns:1fr;gap:10px}.position-arrow{transform:rotate(90deg);justify-self:center}.position-card{min-height:175px}.flow-output-grid{grid-template-columns:1fr 1fr}.marketing-collab,.evidence-grid,.how-steps,.b2b-image-grid{grid-template-columns:1fr}.case-meta{grid-template-columns:1fr 1fr}.b2b-section{padding:55px 0}.b2b-next a strong{font-size:17px}}
     @media(prefers-reduced-motion:reduce){.b2b-lightbox{transition:none}}
+
+    /* Layout refinement: follow the editorial hierarchy used on the Information Architecture page. */
+    .b2b-hero{display:block;max-width:none}
+    .b2b-hero>div{max-width:1050px}
+    .b2b-hero-aside{display:none}
+    .b2b-section-heading{display:block;margin-bottom:36px}
+    .b2b-section-heading h2{max-width:760px;margin-top:12px}
+    .b2b-section-heading>p{max-width:900px;margin:22px 0 0;font-size:.94rem;line-height:1.9}
+    .case-study-top{display:block;max-width:1000px;margin-bottom:48px}
+    .case-study-top>div:first-child{max-width:900px}
+    .case-positioning-copy{max-width:900px;margin-top:24px;font-size:.94rem;line-height:1.9;color:#49453f}
+    .case-positioning-copy p{margin:0 0 15px}
+    .case-positioning-copy p:last-child{margin-bottom:0}
+    @media(max-width:850px){.b2b-section-heading{display:block}.b2b-section-heading>p{margin-top:18px}.case-study-top{display:block}}
   </style>
 </head>
 <body>
@@ -123,7 +137,6 @@
       <h1 id="page-title">B2B Technology <span>Marketing</span></h1>
       <p class="b2b-deck">Making complex technology easier to understand, communicate, and connect with business needs through strategic positioning, content marketing, and digital communication.</p>
     </div>
-    <aside class="b2b-hero-aside"><strong>MAKING TECHNOLOGY RELEVANT TO BUSINESS</strong><p>Understanding the problems businesses face, identifying where technology can provide value, and communicating solutions in ways that make sense to their intended audiences.</p></aside>
   </section>
 
   <section class="b2b-section" aria-labelledby="overview-title">
@@ -156,8 +169,12 @@
           <div><span>COLLABORATION</span><strong>Founder, developers and multimedia officer</strong></div>
           <div><span>WORKING MODEL</span><strong>Strategic guidance and recommendations</strong></div>
         </div>
+        <div class="case-positioning-copy">
+          <p>That insight informed the original messaging concept I developed for the company: <strong>“Simplifying Business for SMEs.”</strong> It gave BaseUp a clear way to communicate who it served and the practical value of its customized approach.</p>
+          <p>As the company's services and product ecosystem expanded, its broader positioning evolved. The founder introduced <strong>Omnichannel</strong> as the overarching benefit, which could accommodate a wider range of connected business solutions.</p>
+          <p>The shift allowed the company's messaging to develop alongside its offerings, rather than remain limited to its original ERP implementation work.</p>
+        </div>
       </div>
-      <div class="b2b-copy"><p>That insight informed the original messaging concept I developed for the company: <strong>“Simplifying Business for SMEs.”</strong> It gave BaseUp a clear way to communicate who it served and the practical value of its customized approach.</p><p>As the company's services and product ecosystem expanded, its broader positioning evolved. The founder introduced <strong>Omnichannel</strong> as the overarching benefit, which could accommodate a wider range of connected business solutions.</p><p>The shift allowed the company's messaging to develop alongside its offerings, rather than remain limited to its original ERP implementation work.</p></div>
     </div>
 
     <div class="positioning-evolution" aria-label="Evolution of BaseUp Labs positioning">
