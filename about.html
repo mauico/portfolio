@@ -1,41 +1,254 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="About section of the Maurice Cordero portfolio."><meta name="theme-color" content="#f5f2eb"><title>About | Maurice Cordero</title>
-<link rel="stylesheet" href="styles.css"><!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KZCKDB6Z');</script>
-<!-- End Google Tag Manager -->
-</head><body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZCKDB6Z"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) --><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <a class="wordmark" href="index.html" aria-label="Maurice Cordero home">MAURICE CORDERO<span>.</span></a>
-  <nav class="desktop-nav" aria-label="Main navigation">
-    <a class="top-link" href="about.html">About</a>
-    <div class="explore-wrap">
-      <button class="explore-trigger" type="button" aria-expanded="false" aria-controls="explore-menu">Explore <span class="chevron" aria-hidden="true"></span></button>
-      <div class="explore-menu" id="explore-menu" hidden>
-        <p class="menu-kicker">EXPLORE THE PORTFOLIO</p><div class="menu-grid"><a href="academic-work.html">Academic Work</a><a href="b2b-technology-marketing.html">B2B Technology Marketing</a><a href="creative-production-visual-storytelling.html">Creative Production and Visual Story Telling</a><a href="digital-content-web-operations.html">Digital Content & Web Operations</a><a href="editorial-strategy-digital-publishing.html">Editorial Strategy & Digital Publishing</a><a href="information-architecture-digital-experience.html">Information Architecture & Digital Experience</a></div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maurice Cordero is a senior strategic communications and digital professional working across communications, digital strategy, content, technology, and marketing.">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>About | Maurice Cordero</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KZCKDB6Z');</script>
+  <!-- End Google Tag Manager -->
+  <style>
+    .about-page{max-width:var(--content);margin:0 auto;padding:0 var(--gutter)}
+    .about-hero{padding:clamp(72px,10vw,140px) 0 clamp(58px,8vw,104px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(36px,8vw,120px);align-items:end;border-bottom:1px solid var(--line)}
+    .about-hero h1{font-size:clamp(43px,6.4vw,88px);line-height:1.04;letter-spacing:-.065em;font-weight:500;max-width:850px;margin:16px 0 25px}
+    .about-hero h1 span{color:var(--accent)}
+    .about-lede{font-size:clamp(15px,1.45vw,19px);line-height:1.85;color:var(--muted);max-width:690px;margin:0}
+    .about-hero-aside{padding:0 0 5px 24px;border-left:2px solid var(--accent)}
+    .about-hero-aside p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+    .about-hero-aside strong{display:block;color:var(--ink);font-size:12px;letter-spacing:.08em;margin-bottom:10px}
+    .about-section{display:grid;grid-template-columns:minmax(190px,.62fr) minmax(0,1.38fr);gap:clamp(30px,7vw,100px);padding:clamp(55px,8vw,105px) 0;border-bottom:1px solid var(--line)}
+    .about-section-heading h2{font-size:clamp(28px,3.5vw,45px);line-height:1.13;letter-spacing:-.045em;font-weight:500;margin:10px 0 0}
+    .about-section-content{min-width:0}
+    .about-section-content p{font-size:13px;line-height:1.95;color:var(--muted);margin:0 0 18px}
+    .about-section-content p:last-child{margin-bottom:0}
+    .about-competencies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 35px;margin-top:8px}
+    .about-competency{padding:18px 0;border-top:1px solid var(--line)}
+    .about-competency h3{font-size:14px;font-weight:500;margin:0 0 7px}
+    .about-competency p{font-size:12px;line-height:1.8;margin:0}
+    .career-list{border-top:1px solid var(--line)}
+    .career-item{display:grid;grid-template-columns:minmax(145px,.55fr) minmax(0,1.45fr);gap:22px;padding:23px 0;border-bottom:1px solid var(--line)}
+    .career-date{font-size:11px;line-height:1.7;color:var(--muted)}
+    .career-detail h3{font-size:15px;font-weight:600;margin:0 0 4px}
+    .career-org{font-size:12px;color:var(--muted);margin:0 0 9px!important}
+    .career-detail p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+    .career-subrole{margin-top:17px;padding-top:15px;border-top:1px solid rgba(23,23,21,.13)}
+    .career-subrole h4{font-size:13px;font-weight:500;margin:0 0 3px}
+    .career-subrole .career-date{margin-bottom:6px}
+    .education-list{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .education-item{padding-top:17px;border-top:1px solid var(--line)}
+    .education-item h3{font-size:14px;font-weight:600;margin:0 0 5px}
+    .education-item p{font-size:12px;margin:0 0 5px}
+    .education-item .education-year{font-size:11px;color:var(--muted)}
+    .about-awards{margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+    .about-awards h3{font-size:13px;font-weight:600;margin:0 0 12px}
+    .about-awards ul{margin:0;padding-left:18px}
+    .about-awards li{font-size:12px;line-height:1.8;color:var(--muted);margin:5px 0}
+    .about-approach{background:rgba(23,23,21,.035);padding:clamp(25px,4vw,48px);margin-top:0}
+    .about-approach p{max-width:850px;font-size:14px;line-height:1.95;color:var(--muted);margin:0}
+    .about-cv{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:clamp(35px,6vw,70px) 0;border-bottom:1px solid var(--line)}
+    .about-cv h2{font-size:clamp(26px,3vw,38px);font-weight:500;letter-spacing:-.04em;margin:8px 0}
+    .about-cv p{font-size:12px;line-height:1.8;color:var(--muted);margin:0;max-width:600px}
+    .cv-download{display:inline-flex;align-items:center;gap:15px;padding:15px 20px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:12px;font-weight:500;white-space:nowrap;transition:background .2s}
+    .cv-download:hover{background:var(--accent)}
+    .cv-download span{font-size:17px}
+    .about-capabilities{padding:clamp(45px,6vw,75px) 0}
+    .about-capabilities h2{font-size:clamp(27px,3.2vw,40px);font-weight:500;letter-spacing:-.04em;margin:8px 0 24px}
+    .about-capability-links{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .about-capability-links a{min-height:74px;padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;font-size:12px;line-height:1.55}
+    .about-capability-links a:hover{color:var(--accent)}
+    .about-capability-links span{color:var(--accent);font-size:16px}
+    @media(max-width:760px){
+      .about-hero{grid-template-columns:1fr;gap:35px;padding-top:65px}
+      .about-hero-aside{max-width:500px}
+      .about-section{grid-template-columns:1fr;gap:25px}
+      .career-item{grid-template-columns:1fr;gap:7px}
+      .education-list{grid-template-columns:1fr}
+      .about-cv{align-items:flex-start;flex-direction:column}
+      .about-capability-links{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:480px){
+      .about-competencies{grid-template-columns:1fr}
+      .about-capability-links{grid-template-columns:1fr}
+      .cv-download{width:100%;justify-content:space-between}
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZCKDB6Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Maurice Cordero home">MAURICE CORDERO<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="top-link" href="about.html" aria-current="page">About</a>
+      <div class="explore-wrap">
+        <button class="explore-trigger" type="button" aria-expanded="false" aria-controls="explore-menu">Explore <span class="chevron" aria-hidden="true"></span></button>
+        <div class="explore-menu" id="explore-menu" hidden>
+          <p class="menu-kicker">EXPLORE THE PORTFOLIO</p>
+          <div class="menu-grid">
+            <a href="academic-work.html">Academic Work</a>
+            <a href="b2b-technology-marketing.html">B2B Technology Marketing</a>
+            <a href="creative-production-visual-storytelling.html">Creative Production &amp; Visual Storytelling</a>
+            <a href="digital-content-web-operations.html">Digital Content &amp; Web Operations</a>
+            <a href="editorial-strategy-digital-publishing.html">Editorial Strategy &amp; Digital Publishing</a>
+            <a href="information-architecture-digital-experience.html">Information Architecture &amp; Digital Experience</a>
+          </div>
+        </div>
       </div>
+    </nav>
+    <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span></button>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" hidden aria-label="Mobile navigation">
+    <a href="about.html" aria-current="page">About</a>
+    <button class="mobile-explore-trigger" type="button" aria-expanded="false" aria-controls="mobile-explore-list">Explore <span class="chevron"></span></button>
+    <div class="mobile-explore-list" id="mobile-explore-list" hidden>
+      <a href="academic-work.html">Academic Work</a>
+      <a href="b2b-technology-marketing.html">B2B Technology Marketing</a>
+      <a href="creative-production-visual-storytelling.html">Creative Production &amp; Visual Storytelling</a>
+      <a href="digital-content-web-operations.html">Digital Content &amp; Web Operations</a>
+      <a href="editorial-strategy-digital-publishing.html">Editorial Strategy &amp; Digital Publishing</a>
+      <a href="information-architecture-digital-experience.html">Information Architecture &amp; Digital Experience</a>
     </div>
   </nav>
-  <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span></button>
-</header>
-<nav class="mobile-menu" id="mobile-menu" hidden aria-label="Mobile navigation">
-  <a href="about.html">About</a>
-  <button class="mobile-explore-trigger" type="button" aria-expanded="false" aria-controls="mobile-explore-list">Explore <span class="chevron"></span></button>
-  <div class="mobile-explore-list" id="mobile-explore-list" hidden><a href="academic-work.html">Academic Work</a><a href="b2b-technology-marketing.html">B2B Technology Marketing</a><a href="creative-production-visual-storytelling.html">Creative Production and Visual Story Telling</a><a href="digital-content-web-operations.html">Digital Content & Web Operations</a><a href="editorial-strategy-digital-publishing.html">Editorial Strategy & Digital Publishing</a><a href="information-architecture-digital-experience.html">Information Architecture & Digital Experience</a></div>
-</nav><main id="main"><section class="under-construction"><p class="eyebrow">About</p><h1>Under Construction</h1></section></main><footer class="site-footer">
-  <div class="footer-main"><div><a class="footer-name" href="index.html">Maurice Cordero</a><p class="footer-note">Digital content · Editorial · Technology · Creative production</p></div>
-  <div class="footer-contact"><a href="mailto:maurice.cordero@gmail.com">maurice.cordero@gmail.com</a>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/mauricecordero" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.4 9.5H7v11H3.4v-11Zm5.8 0h3.4V11h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.4v6h-3.6v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.4H9.2v-11Z"/></svg><span>LinkedIn</span></a>
-      <a href="https://www.instagram.com/untzuntzuntzuntz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.6" r="1.1"/></svg><span>Instagram</span></a>
+
+  <main id="main" class="about-page">
+    <section class="about-hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">ABOUT MAURICE CORDERO</p>
+        <h1 id="page-title">Senior Strategic Communications <span>&amp; Digital Professional</span></h1>
+        <p class="about-lede">I work across strategic communications, digital strategy, content, technology, and marketing. My experience brings together institutional communications, brand development, digital platforms, and the organization of information into useful experiences for people.</p>
+      </div>
+      <aside class="about-hero-aside">
+        <strong>MANILA, PHILIPPINES</strong>
+        <p>My work spans institutional communications and digital operations, with additional experience in B2B technology and product marketing. I am interested in roles where strategic direction, clear communication, and practical understanding of digital environments come together.</p>
+      </aside>
+    </section>
+
+    <section class="about-section" aria-labelledby="profile-title">
+      <div class="about-section-heading"><p class="eyebrow">PROFESSIONAL PROFILE</p><h2 id="profile-title">Connecting communication, content, and technology</h2></div>
+      <div class="about-section-content">
+        <p>My career began in business development, sales, and commercial operations before moving into institutional marketing, branding, and creative services. Over time, my work expanded into digital communications, website strategy and administration, content management, editorial planning, and digital experience development.</p>
+        <p>At De La Salle-College of Saint Benilde, I have held successive roles across marketing, branding and creative services, and content management. This experience has involved both strategic direction and hands-on work across institutional communication, brand systems, web platforms, publishing operations, and digital initiatives.</p>
+        <p>Alongside my institutional role, I work with BaseUp Labs as a Web &amp; Content Specialist on a consultancy basis. My work there focuses on B2B technology, brand and product messaging, content strategy, and communicating business software in ways that are clear and relevant to its intended market.</p>
+        <p>I approach work by understanding the wider objective, identifying what needs to be communicated or organized, and shaping a practical direction for the people and platforms involved. Depending on the project, that can mean setting strategy, developing a structure, guiding creative or technical collaborators, or working directly on the content and implementation.</p>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="expertise-title">
+      <div class="about-section-heading"><p class="eyebrow">CORE COMPETENCIES</p><h2 id="expertise-title">Areas of practice</h2></div>
+      <div class="about-section-content">
+        <div class="about-competencies">
+          <article class="about-competency"><h3>Strategic Communications &amp; Marketing</h3><p>Institutional communications, marketing communications, brand positioning, and communication planning.</p></article>
+          <article class="about-competency"><h3>Digital Content Strategy &amp; Management</h3><p>Content planning, publishing systems, editorial governance, and digital content operations.</p></article>
+          <article class="about-competency"><h3>Website Strategy &amp; Digital Operations</h3><p>Website administration, platform management, content structures, and digital publishing environments.</p></article>
+          <article class="about-competency"><h3>Information Architecture &amp; Digital Experience</h3><p>Information organization, navigation, content usability, and the development of purposeful digital experiences.</p></article>
+          <article class="about-competency"><h3>Brand Strategy &amp; Creative Direction</h3><p>Brand development, creative direction, visual communication, and coordination of creative services.</p></article>
+          <article class="about-competency"><h3>B2B Technology &amp; Product Marketing</h3><p>Technology positioning, product messaging, content strategy, and translating technical capabilities into business value.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="experience-title">
+      <div class="about-section-heading"><p class="eyebrow">CAREER HISTORY</p><h2 id="experience-title">Professional experience</h2></div>
+      <div class="about-section-content">
+        <div class="career-list">
+          <article class="career-item">
+            <div class="career-date">AUGUST 2024 – PRESENT</div>
+            <div class="career-detail"><h3>Web &amp; Content Specialist (Consultancy)</h3><p class="career-org">BaseUp Labs</p><p>B2B technology and product marketing, brand positioning, content strategy, and digital communications for business software and technology solutions.</p></div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">FEBRUARY 2010 – PRESENT</div>
+            <div class="career-detail">
+              <h3>De La Salle-College of Saint Benilde</h3>
+              <p class="career-org">Manila, Philippines</p>
+              <div class="career-subrole"><h4>Content Management Unit Head</h4><div class="career-date">October 2023 – Present</div><p>Leads content management and digital publishing work across the College website, including website administration, editorial planning, publishing standards, and digital content operations.</p></div>
+              <div class="career-subrole"><h4>Branding and Creative Services Head</h4><div class="career-date">February 2016 – November 2023</div><p>Handled strategic branding, creative and art direction, website and microsite UX/UI design, marketing and creative services, and third-party vendor management.</p></div>
+              <div class="career-subrole"><h4>Head – Marketing Office</h4><div class="career-date">February 2010 – February 2016</div><p>Worked across marketing research, marketing intelligence, merchandising, brand and identity management, business development, and institutional marketing communications.</p></div>
+            </div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">MAY 2009 – FEBRUARY 2010</div>
+            <div class="career-detail"><h3>Sales Account Executive</h3><p class="career-org">Hotel La Corona Group</p><p>Rooms and banquet sales, corporate account management, and marketing services.</p></div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">JUNE 2007 – MAY 2009</div>
+            <div class="career-detail"><h3>Administration Officer / Store OIC</h3><p class="career-org">Robinsons Department Store</p><p>Store and building administration, customer service, leasing, engineering works, and third-party vendor management.</p></div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">JUNE 2005 – JUNE 2007</div>
+            <div class="career-detail"><h3>Foodcourt Operations Supervisor / OIC</h3><p class="career-org">Shopping Center Management Corporation (SM Supermalls)</p><p>Foodcourt operations, leasing, store administration, engineering, general services, and customer service across multiple mall locations.</p></div>
+          </article>
+          <article class="career-item">
+            <div class="career-date">JUNE 2004 – JUNE 2005</div>
+            <div class="career-detail"><h3>Business Development Executive</h3><p class="career-org">Melawares Manufacturing Corporation</p><p>Channel sales management, business development, retail management, and marketing services.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="education-title">
+      <div class="about-section-heading"><p class="eyebrow">EDUCATION &amp; RECOGNITION</p><h2 id="education-title">Academic background</h2></div>
+      <div class="about-section-content">
+        <div class="education-list">
+          <article class="education-item"><h3>Master of Marketing Communications</h3><p>De La Salle University</p><p class="education-year">2017 · CGPA: 3.731 / 4.000</p></article>
+          <article class="education-item"><h3>Bachelor of Science in Business Administration, Major in Marketing</h3><p>University of the East</p><p class="education-year">2004 · CGPA: 1.897 (Very Good)</p></article>
+        </div>
+        <div class="about-awards">
+          <h3>Selected Recognition</h3>
+          <ul>
+            <li>Contributor, Best Design – Book Design, Adobo Design Awards (2014)</li>
+            <li>Contributor, Bronze Award – Branded Print Content Category, Kidlat Awards (2014)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="approach-title">
+      <div class="about-section-heading"><p class="eyebrow">PROFESSIONAL APPROACH</p><h2 id="approach-title">Direction informed by practice</h2></div>
+      <div class="about-section-content">
+        <div class="about-approach"><p>I value work that brings together clear thinking, sound communication, and practical execution. I am comfortable working across disciplines, setting direction, coordinating with specialists, and taking responsibility for moving projects forward. My experience across marketing, communications, content, and digital platforms allows me to consider both the organizational objective and the experience of the people the work is intended to serve.</p></div>
+      </div>
+    </section>
+
+    <section class="about-cv" aria-labelledby="cv-title">
+      <div>
+        <p class="eyebrow">DOWNLOADABLE CV</p>
+        <h2 id="cv-title">A concise record of my experience</h2>
+        <p>Download my CV for a structured overview of my professional experience, education, and core competencies.</p>
+      </div>
+      <a class="cv-download" href="maurice-cordero-cv.pdf" download="maurice-cordero-cv.pdf">Download CV <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="about-capabilities" aria-labelledby="capabilities-title">
+      <p class="eyebrow">EXPLORE THE PORTFOLIO</p>
+      <h2 id="capabilities-title">Selected areas of work</h2>
+      <div class="about-capability-links">
+        <a href="academic-work.html">Academic Work <span>↗</span></a>
+        <a href="b2b-technology-marketing.html">B2B Technology Marketing <span>↗</span></a>
+        <a href="creative-production-visual-storytelling.html">Creative Production &amp; Visual Storytelling <span>↗</span></a>
+        <a href="digital-content-web-operations.html">Digital Content &amp; Web Operations <span>↗</span></a>
+        <a href="editorial-strategy-digital-publishing.html">Editorial Strategy &amp; Digital Publishing <span>↗</span></a>
+        <a href="information-architecture-digital-experience.html">Information Architecture &amp; Digital Experience <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div><a class="footer-name" href="index.html">Maurice Cordero</a><p class="footer-note">Strategic communications · Digital strategy · Content · Technology</p></div>
+      <div class="footer-contact">
+        <a href="mailto:maurice.cordero@gmail.com">maurice.cordero@gmail.com</a>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/mauricecordero" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.4 9.5H7v11H3.4v-11Zm5.8 0h3.4V11h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.4v6h-3.6v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.4H9.2v-11Z"/></svg><span>LinkedIn</span></a>
+        </div>
+      </div>
     </div>
-  </div></div>
-  <div class="footer-bottom"><span>© 2026 Maurice Cordero. All rights reserved.</span><a href="mailto:maurice.cordero@gmail.com">Get in touch ↗</a></div>
-</footer><script src="script.js"></script></body></html>
+    <div class="footer-bottom"><span>© 2026 Maurice Cordero. All rights reserved.</span><a href="mailto:maurice.cordero@gmail.com">Get in touch ↗</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
