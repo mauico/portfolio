@@ -27,6 +27,8 @@
     .about-competencies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 35px;margin-top:8px}
     .about-competency{padding:18px 0;border-top:1px solid var(--line)}
     .about-competency h3{font-size:14px;font-weight:500;margin:0 0 7px}
+    .about-competency h3 a{color:var(--ink);text-decoration:none;text-underline-offset:4px}
+    .about-competency h3 a:hover{color:var(--accent);text-decoration:underline}
     .about-competency p{font-size:12px;line-height:1.8;margin:0}
     .career-list{border-top:1px solid var(--line)}
     .career-item{display:grid;grid-template-columns:minmax(145px,.55fr) minmax(0,1.45fr);gap:22px;padding:23px 0;border-bottom:1px solid var(--line)}
@@ -42,10 +44,6 @@
     .education-item h3{font-size:14px;font-weight:600;margin:0 0 5px}
     .education-item p{font-size:12px;margin:0 0 5px}
     .education-item .education-year{font-size:11px;color:var(--muted)}
-    .about-awards{margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
-    .about-awards h3{font-size:13px;font-weight:600;margin:0 0 12px}
-    .about-awards ul{margin:0;padding-left:18px}
-    .about-awards li{font-size:12px;line-height:1.8;color:var(--muted);margin:5px 0}
     .about-approach{background:rgba(23,23,21,.035);padding:clamp(25px,4vw,48px);margin-top:0}
     .about-approach p{max-width:850px;font-size:14px;line-height:1.95;color:var(--muted);margin:0}
     .about-cv{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:clamp(35px,6vw,70px) 0;border-bottom:1px solid var(--line)}
@@ -54,12 +52,6 @@
     .cv-download{display:inline-flex;align-items:center;gap:15px;padding:15px 20px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:12px;font-weight:500;white-space:nowrap;transition:background .2s}
     .cv-download:hover{background:var(--accent)}
     .cv-download span{font-size:17px}
-    .about-capabilities{padding:clamp(45px,6vw,75px) 0}
-    .about-capabilities h2{font-size:clamp(27px,3.2vw,40px);font-weight:500;letter-spacing:-.04em;margin:8px 0 24px}
-    .about-capability-links{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-    .about-capability-links a{min-height:74px;padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;font-size:12px;line-height:1.55}
-    .about-capability-links a:hover{color:var(--accent)}
-    .about-capability-links span{color:var(--accent);font-size:16px}
     @media(max-width:760px){
       .about-hero{grid-template-columns:1fr;gap:35px;padding-top:65px}
       .about-hero-aside{max-width:500px}
@@ -67,11 +59,9 @@
       .career-item{grid-template-columns:1fr;gap:7px}
       .education-list{grid-template-columns:1fr}
       .about-cv{align-items:flex-start;flex-direction:column}
-      .about-capability-links{grid-template-columns:1fr 1fr}
     }
     @media(max-width:480px){
       .about-competencies{grid-template-columns:1fr}
-      .about-capability-links{grid-template-columns:1fr}
       .cv-download{width:100%;justify-content:space-between}
     }
   </style>
@@ -142,12 +132,12 @@
       <div class="about-section-heading"><p class="eyebrow">CORE COMPETENCIES</p><h2 id="expertise-title">Areas of practice</h2></div>
       <div class="about-section-content">
         <div class="about-competencies">
-          <article class="about-competency"><h3>Strategic Communications &amp; Marketing</h3><p>Institutional communications, marketing communications, brand positioning, and communication planning.</p></article>
-          <article class="about-competency"><h3>Digital Content Strategy &amp; Management</h3><p>Content planning, publishing systems, editorial governance, and digital content operations.</p></article>
-          <article class="about-competency"><h3>Website Strategy &amp; Digital Operations</h3><p>Website administration, platform management, content structures, and digital publishing environments.</p></article>
-          <article class="about-competency"><h3>Information Architecture &amp; Digital Experience</h3><p>Information organization, navigation, content usability, and the development of purposeful digital experiences.</p></article>
-          <article class="about-competency"><h3>Brand Strategy &amp; Creative Direction</h3><p>Brand development, creative direction, visual communication, and coordination of creative services.</p></article>
-          <article class="about-competency"><h3>B2B Technology &amp; Product Marketing</h3><p>Technology positioning, product messaging, content strategy, and translating technical capabilities into business value.</p></article>
+          <article class="about-competency"><h3><a href="editorial-strategy-digital-publishing.html">Strategic Communications &amp; Marketing</a></h3><p>Institutional communications, marketing communications, brand positioning, and communication planning.</p></article>
+          <article class="about-competency"><h3><a href="digital-content-web-operations.html">Digital Content Strategy &amp; Management</a></h3><p>Content planning, publishing systems, editorial governance, and digital content operations.</p></article>
+          <article class="about-competency"><h3><a href="digital-content-web-operations.html">Website Strategy &amp; Digital Operations</a></h3><p>Website administration, platform management, content structures, and digital publishing environments.</p></article>
+          <article class="about-competency"><h3><a href="information-architecture-digital-experience.html">Information Architecture &amp; Digital Experience</a></h3><p>Information organization, navigation, content usability, and the development of purposeful digital experiences.</p></article>
+          <article class="about-competency"><h3><a href="creative-production-visual-storytelling.html">Brand Strategy &amp; Creative Direction</a></h3><p>Brand development, creative direction, visual communication, and coordination of creative services.</p></article>
+          <article class="about-competency"><h3><a href="b2b-technology-marketing.html">B2B Technology &amp; Product Marketing</a></h3><p>Technology positioning, product messaging, content strategy, and translating technical capabilities into business value.</p></article>
         </div>
       </div>
     </section>
@@ -158,7 +148,7 @@
         <div class="career-list">
           <article class="career-item">
             <div class="career-date">AUGUST 2024 – PRESENT</div>
-            <div class="career-detail"><h3>Web &amp; Content Specialist (Consultancy)</h3><p class="career-org">BaseUp Labs</p><p>B2B technology and product marketing, brand positioning, content strategy, and digital communications for business software and technology solutions.</p></div>
+            <div class="career-detail"><h3>Web &amp; Content Specialist (Consultancy)</h3><p class="career-org">BaseUp Labs</p><p>Supports the marketing and communication of business software and technology solutions, with a focus on brand positioning, product messaging, content strategy, and digital communications. The consultancy combines strategic planning with content development for the company’s B2B technology offerings.</p></div>
           </article>
           <article class="career-item">
             <div class="career-date">FEBRUARY 2010 – PRESENT</div>
@@ -172,39 +162,31 @@
           </article>
           <article class="career-item">
             <div class="career-date">MAY 2009 – FEBRUARY 2010</div>
-            <div class="career-detail"><h3>Sales Account Executive</h3><p class="career-org">Hotel La Corona Group</p><p>Rooms and banquet sales, corporate account management, and marketing services.</p></div>
+            <div class="career-detail"><h3>Sales Account Executive</h3><p class="career-org">Hotel La Corona Group</p><p>Handled sales and account development for Hotel La Corona Lipa, focusing on group bookings, corporate accounts, and banquet sales. The role involved developing business opportunities and managing client requirements across the property’s accommodation and events offerings.</p></div>
           </article>
           <article class="career-item">
             <div class="career-date">JUNE 2007 – MAY 2009</div>
-            <div class="career-detail"><h3>Administration Officer / Store OIC</h3><p class="career-org">Robinsons Department Store</p><p>Store and building administration, customer service, leasing, engineering works, and third-party vendor management.</p></div>
+            <div class="career-detail"><h3>Administration Officer / Store OIC</h3><p class="career-org">Robinsons Department Store</p><p>Oversaw store and building administration at Robinsons Department Store branches in Ermita and Malabon. Responsibilities covered customer service, leasing, engineering works, general services, and coordination with third-party vendors to support daily store operations.</p></div>
           </article>
           <article class="career-item">
             <div class="career-date">JUNE 2005 – JUNE 2007</div>
-            <div class="career-detail"><h3>Foodcourt Operations Supervisor / OIC</h3><p class="career-org">Shopping Center Management Corporation (SM Supermalls)</p><p>Foodcourt operations, leasing, store administration, engineering, general services, and customer service across multiple mall locations.</p></div>
+            <div class="career-detail"><h3>Foodcourt Operations Supervisor / OIC</h3><p class="career-org">Shopping Center Management Corporation (SM Supermalls)</p><p>Supervised foodcourt operations at SM City San Lazaro, SM City Manila, and SM City Centerpoint in Sta. Mesa. The role covered tenant coordination, leasing, store administration, engineering, general services, and customer service across the mall locations handled.</p></div>
           </article>
           <article class="career-item">
             <div class="career-date">JUNE 2004 – JUNE 2005</div>
-            <div class="career-detail"><h3>Business Development Executive</h3><p class="career-org">Melawares Manufacturing Corporation</p><p>Channel sales management, business development, retail management, and marketing services.</p></div>
+            <div class="career-detail"><h3>Business Development Executive</h3><p class="career-org">Melawares Manufacturing Corporation</p><p>Managed business development and channel sales across key retail accounts, including NCCC Malls, Gaisano Group, LCC Malls, KCC GenSan, and WalterMart. The portfolio also included institutional and long-standing legacy clients in Binondo, among the company’s earliest accounts.</p></div>
           </article>
         </div>
       </div>
     </section>
 
     <section class="about-section" aria-labelledby="education-title">
-      <div class="about-section-heading"><p class="eyebrow">EDUCATION &amp; RECOGNITION</p><h2 id="education-title">Academic background</h2></div>
+      <div class="about-section-heading"><p class="eyebrow">EDUCATION</p><h2 id="education-title">Academic background</h2></div>
       <div class="about-section-content">
         <div class="education-list">
           <article class="education-item"><h3>Master of Marketing Communications</h3><p>De La Salle University</p><p class="education-year">2017 · CGPA: 3.731 / 4.000</p></article>
           <article class="education-item"><h3>Bachelor of Science in Business Administration, Major in Marketing</h3><p>University of the East</p><p class="education-year">2004 · CGPA: 1.897 (Very Good)</p></article>
-        </div>
-        <div class="about-awards">
-          <h3>Selected Recognition</h3>
-          <ul>
-            <li>Contributor, Best Design – Book Design, Adobo Design Awards (2014)</li>
-            <li>Contributor, Bronze Award – Branded Print Content Category, Kidlat Awards (2014)</li>
-          </ul>
-        </div>
-      </div>
+        </div></div>
     </section>
 
     <section class="about-section" aria-labelledby="approach-title">
@@ -222,20 +204,7 @@
       </div>
       <a class="cv-download" href="maurice-cordero-cv.pdf" download="maurice-cordero-cv.pdf">Download CV <span aria-hidden="true">↓</span></a>
     </section>
-
-    <section class="about-capabilities" aria-labelledby="capabilities-title">
-      <p class="eyebrow">EXPLORE THE PORTFOLIO</p>
-      <h2 id="capabilities-title">Selected areas of work</h2>
-      <div class="about-capability-links">
-        <a href="academic-work.html">Academic Work <span>↗</span></a>
-        <a href="b2b-technology-marketing.html">B2B Technology Marketing <span>↗</span></a>
-        <a href="creative-production-visual-storytelling.html">Creative Production &amp; Visual Storytelling <span>↗</span></a>
-        <a href="digital-content-web-operations.html">Digital Content &amp; Web Operations <span>↗</span></a>
-        <a href="editorial-strategy-digital-publishing.html">Editorial Strategy &amp; Digital Publishing <span>↗</span></a>
-        <a href="information-architecture-digital-experience.html">Information Architecture &amp; Digital Experience <span>↗</span></a>
-      </div>
-    </section>
-  </main>
+</main>
 
   <footer class="site-footer">
     <div class="footer-main">
