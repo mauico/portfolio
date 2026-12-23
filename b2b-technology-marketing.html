@@ -17,8 +17,6 @@
   <style>
     .b2b-page{max-width:var(--content);margin:0 auto;padding:0 var(--gutter) 0}
     .b2b-hero{padding:clamp(70px,10vw,142px) 0 clamp(55px,7vw,92px);border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(230px,.65fr);gap:clamp(35px,7vw,110px);align-items:end}
-    .b2b-hero h1{font-size:clamp(3.6rem,9vw,8.6rem);line-height:.92;letter-spacing:-.085em;font-weight:600;margin:20px 0 28px;max-width:950px}
-    .b2b-hero h1 span{color:var(--ink);font-weight:400}
     .b2b-deck{font-size:clamp(1.05rem,1.65vw,1.4rem);line-height:1.6;color:#45413c;max-width:780px;margin:0}
     .b2b-hero-aside{border-left:2px solid var(--accent);padding:5px 0 5px 20px}
     .b2b-hero-aside strong{display:block;font-size:.72rem;letter-spacing:.13em;font-weight:600;margin-bottom:12px}
@@ -76,7 +74,7 @@
     .b2b-next{max-width:var(--content);margin:0 auto;padding:clamp(38px,5vw,65px) var(--gutter);display:flex;justify-content:flex-end;align-items:flex-end;border-bottom:1px solid var(--line)}.b2b-next a{display:flex;flex-direction:column;align-items:flex-end;gap:5px;text-decoration:none}.b2b-next a span{font-size:9px;letter-spacing:.14em;color:var(--accent);font-weight:600}.b2b-next a strong{font-size:20px;font-weight:500;letter-spacing:-.03em}.b2b-next a:hover strong{color:var(--accent)}
     body.lightbox-open{overflow:hidden}.b2b-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center;padding:5vh 5vw}.b2b-lightbox.is-open{display:flex}.b2b-lightbox img{max-width:90vw;max-height:88vh;width:auto;height:auto;object-fit:contain}.b2b-lightbox button{position:absolute;top:16px;right:22px;border:0;background:transparent;color:#fff;font:300 42px/1 Poppins,Arial,sans-serif;cursor:pointer;padding:8px 12px}.b2b-lightbox button:focus-visible{outline:2px solid white;outline-offset:4px}.b2b-lightbox[aria-hidden="true"]{visibility:hidden}
     @media(max-width:850px){.b2b-hero{grid-template-columns:1fr}.b2b-hero-aside{max-width:520px}.b2b-section-heading{grid-template-columns:1fr;gap:12px}.case-study-top,.product-feature,.ovu-case{grid-template-columns:1fr}.content-flow{grid-template-columns:1fr;gap:8px}.flow-arrow{transform:rotate(90deg)}.flow-source,.flow-output,.flow-destination{min-height:0}.flow-branch{margin-top:12px}.marketing-collab{grid-template-columns:1fr 1fr}.client-context{grid-template-columns:1fr}.how-steps{grid-template-columns:1fr 1fr}}
-    @media(max-width:600px){.b2b-hero h1{font-size:clamp(3.2rem,15vw,5rem)}.b2b-expertise-grid,.product-grid{grid-template-columns:1fr}.b2b-expertise-grid article{min-height:0;padding:21px 18px}.positioning-evolution{grid-template-columns:1fr;gap:10px}.position-arrow{transform:rotate(90deg);justify-self:center}.position-card{min-height:175px}.flow-output-grid{grid-template-columns:1fr 1fr}.marketing-collab,.evidence-grid,.how-steps,.b2b-image-grid{grid-template-columns:1fr}.case-meta{grid-template-columns:1fr 1fr}.b2b-section{padding:55px 0}.b2b-next a strong{font-size:17px}}
+    @media(max-width:600px){.b2b-expertise-grid,.product-grid{grid-template-columns:1fr}.b2b-expertise-grid article{min-height:0;padding:21px 18px}.positioning-evolution{grid-template-columns:1fr;gap:10px}.position-arrow{transform:rotate(90deg);justify-self:center}.position-card{min-height:175px}.flow-output-grid{grid-template-columns:1fr 1fr}.marketing-collab,.evidence-grid,.how-steps,.b2b-image-grid{grid-template-columns:1fr}.case-meta{grid-template-columns:1fr 1fr}.b2b-section{padding:55px 0}.b2b-next a strong{font-size:17px}}
     @media(prefers-reduced-motion:reduce){.b2b-lightbox{transition:none}}
 
     /* Layout refinement: follow the editorial hierarchy used on the Information Architecture page. */
@@ -134,7 +132,7 @@
   <section class="b2b-hero" aria-labelledby="page-title">
     <div>
       <p class="eyebrow">POSITIONING · PRODUCT MARKETING · CONTENT</p>
-      <h1 id="page-title">B2B Technology <span>Marketing</span></h1>
+      <h1 id="page-title"><span>B2B Technology Marketing</span></h1>
       <p class="b2b-deck">Making complex technology easier to understand, communicate, and connect with business needs through strategic positioning, content marketing, and digital communication.</p>
     </div>
   </section>
