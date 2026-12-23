@@ -42,7 +42,7 @@
 .academic-page{max-width:var(--content);margin:0 auto;padding:0 var(--gutter) 80px}
 .academic-hero{padding:clamp(66px,9vw,132px) 0 58px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,290px);gap:clamp(32px,6vw,90px);align-items:end}
 .academic-hero h1{font-size:clamp(3.8rem,10vw,9rem);line-height:.92;letter-spacing:-.085em;margin:18px 0 24px;font-weight:600}
-.academic-hero h1 span{color:var(--accent);font-weight:400}
+.academic-hero h1 span{color:var(--ink);font-weight:400}
 .academic-deck{font-size:clamp(1.05rem,1.7vw,1.45rem);line-height:1.55;max-width:800px;margin:0;color:#45413c}
 .academic-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px;margin-top:52px;max-width:800px}
 .academic-meta div,.academic-credentials>div:last-child{display:flex;flex-direction:column;gap:5px}
@@ -139,4 +139,4 @@ html{scroll-padding-top:92px}
 .editorial-hero h1 span,
 .ia-hero h1 span,
 .project-hero-copy h1 span,
-.academic-hero h1 span{color:var(--accent)}
+.academic-hero h1 span{color:var(--ink)}
